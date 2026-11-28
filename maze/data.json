@@ -1,7 +1,8 @@
-
 {
   "code": "tds-0dba4388c3",
   "orders": 14,
   "revenue": 4050,
-  "top_item": "idli"
+  "top_item": "idli",
+  "version": 2,
+  "currency": "INR"
 }
